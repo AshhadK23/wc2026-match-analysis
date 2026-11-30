@@ -39,7 +39,12 @@ It's the same question a business asks about *quality* versus *volume* metrics (
 ## Visuals
 | Back-test on knockout ties | Possession by result | Goals vs. xG |
 |---|---|---|
-| ![Back-test](figures/backtest_knockouts.png) | ![Possession](figures/possession_by_result.png) | ![Goals vs xG](figures/goals_vs_xg.png) |
+| ![Back-test](backtest_knockouts.png) | ![Possession](possession_by_result.png) | ![Goals vs xG](goals_vs_xg.png) |
+
+### More charts
+| Tournament overview | Winning combination | Spain team profile |
+|---|---|---|
+| ![Overview](TournamentOverview.png) | ![Winning combo](TournamentWinningCombo.png) | ![Spain](Spain_Team_Profile.png) |
 
 ## Tools
 Python (pandas, statsmodels, matplotlib) · Stata (replication of all models) · Excel
@@ -51,7 +56,7 @@ Python (pandas, statsmodels, matplotlib) · Stata (replication of all models) ·
 | `analysis.py` | Cleaning, reshaping, models and figures |
 | `FWC_2026_analysis.do` | Stata replication of all models |
 | `sample_match_stats.csv` | 20-row sample of the dataset (structure only) |
-| `figures/` | Key charts |
+| `*.png` | Charts used in this README |
 
 ## How to run
 ```bash
