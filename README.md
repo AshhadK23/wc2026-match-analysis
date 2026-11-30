@@ -49,8 +49,8 @@ Python (pandas, statsmodels, matplotlib) · Stata (replication of all models) ·
 |---|---|
 | `FWC2026_Research_Paper.pdf` | Full working paper (17 pages) |
 | `analysis.py` | Cleaning, reshaping, models and figures |
-| `wc2026_analysis.do` | Stata replication of all models |
-| `data/sample_match_stats.csv` | 20-row sample of the dataset (structure only) |
+| `FWC_2026_analysis.do` | Stata replication of all models |
+| `sample_match_stats.csv` | 20-row sample of the dataset (structure only) |
 | `figures/` | Key charts |
 
 ## How to run
